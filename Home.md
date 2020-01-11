@@ -3,12 +3,21 @@ Willkommen bei der Einsteiger Dokumentation für die SmartHome Software "FHEM".
 
 Die nun folgende Übersicht soll dir bei den ersten Schritten mit FHEM helfen.
 
-Standard Module:
+## Erste Einrichtung:
+### Automatisierter Aufbau
+* Ansible
+* Chef
+
+### Manueller Aufbau
+
+
+
+## Standard Module:
 * Bewohner
 
-Informationen:
+## Informationen:
 * Wetter
 * NINA
 
-Verbindung mehrere Module:
+## Verbindung mehrere Module:
 * DOIF
