@@ -19,5 +19,5 @@ Die nun folgende Übersicht soll dir bei den ersten Schritten mit FHEM helfen.
 * Wetter
 * NINA
 
-## Verbindung mehrere Module:
+## Verbindung mehrerer Module:
 * DOIF
