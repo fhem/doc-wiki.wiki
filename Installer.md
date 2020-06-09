@@ -6,9 +6,17 @@ Die gespeicherten Module sollen dabei persistiert werden.
 
 Der Installer soll eine Liste der installieren Module führen, die persistier und bei einer Neuinstallation automatisch installiert wird. 
 
-Siehe auch  https://metacpan.org/release/CPAN-Mini-Inject für eine Möglichkeit, Module in einen lokalen CPAN-Mirror zu injizieren. 
+
 
 Man muss hier zwischen mehreren Teilen trennen:
 * FHEM-Modul als graphischer Installer
 * Package mit Logik
 * CLI App als textbasierter Installer
+
+### Offene Fragen
+* Was kann vom FHEM Installer benutzt werden? Ist es sinnvoll diesen zu erweitern? Julian ist ATM nur wenig bei FHEM aktiv.
+* Gibt es CPAN-Module für Git?
+* Wie installiert man den Installer?
+
+### Siehe auch
+* Siehe auch  [CPAN::Mini::Inject](https://metacpan.org/release/CPAN-Mini-Inject) für eine Möglichkeit, Module in einen lokalen CPAN-Mirror zu injizieren. 
