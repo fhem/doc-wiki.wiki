@@ -15,7 +15,7 @@ Man muss hier zwischen mehreren Teilen trennen:
 
 ### Offene Fragen
 * Was kann vom FHEM Installer benutzt werden? Ist es sinnvoll diesen zu erweitern? Julian ist ATM nur wenig bei FHEM aktiv.
-* Gibt es CPAN-Module für Git?
+* Gibt es CPAN-Module für Git? Ja: [Git](https://metacpan.org/pod/Git)
 * Wie installiert man den Installer?
 
 ### Siehe auch
